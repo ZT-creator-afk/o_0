@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>聯絡我 - 我的個人網站</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">我的網站</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li><a class="nav-link" href="index.html">首頁</a></li>
+                    <li><a class="nav-link" href="about.html">關於我</a></li>
+                    <li><a class="nav-link" href="portfolio.html">作品集</a></li>
+                    <li><a class="nav-link active" href="skills.html">技能</a></li>
+                    <li><a class="nav-link" href="contact.html">聯絡我</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-4">聯絡我</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title">我的資訊</h5>
+                            <p><strong>姓名：</strong> 游易鑫</p>
+                            <p><strong>Email：</strong> eason.yu.1024@gmail.col-md-6</p>
+                            <p><strong>電話：</strong> 0987305795</p>
+                            <p class="text-muted">歡迎透過表單或以上方式聯絡我！</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card shadow">
+                        <div class="card-body">
+                            <h5 class="card-title">聯絡表單</h5>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">姓名</label>
+                                    <input type="text" class="form-control" id="name" placeholder="請輸入姓名">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" placeholder="請輸入Email">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">電話</label>
+                                    <input type="text" class="form-control" id="phone" placeholder="請輸入電話">
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">訊息</label>
+                                    <textarea class="form-control" id="message" rows="4" placeholder="請輸入訊息"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">送出</button>
+                                <button type="reset" class="btn btn-secondary">清除</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
